@@ -1,0 +1,40 @@
+import { t as require_jsx_runtime } from "./jsx-runtime-DlQpZDRJ.js";
+import { O as gt } from "./useActiveWallet-CvmN8neg-C96VpISj.js";
+import { t as ForwardRef } from "./InformationCircleIcon-DWbXNr2N.js";
+//#region node_modules/@privy-io/react-auth/dist/esm/InfoBanner-DkQEPd77.mjs
+var import_jsx_runtime = require_jsx_runtime();
+var i = ({ children: t, theme: i }) => /*#__PURE__*/ (0, import_jsx_runtime.jsxs)(l, {
+	$theme: i,
+	children: [/*#__PURE__*/ (0, import_jsx_runtime.jsx)(ForwardRef, {
+		width: "20px",
+		height: "20px",
+		color: "var(--privy-color-icon-muted)",
+		strokeWidth: 1.5,
+		style: { flexShrink: 0 }
+	}), /*#__PURE__*/ (0, import_jsx_runtime.jsx)(n, {
+		$theme: i,
+		children: t
+	})]
+});
+var l = gt.div`
+  display: flex;
+  gap: 0.75rem;
+  background-color: var(--privy-color-background-2);
+  align-items: flex-start;
+  padding: 1rem;
+  border-radius: 0.75rem;
+`, n = gt.div`
+  color: ${(r) => "dark" === r.$theme ? "var(--privy-color-foreground-2)" : "var(--privy-color-foreground)"};
+  flex: 1;
+  text-align: left;
+
+  /* text-sm/font-regular */
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.375rem; /* 157.143% */
+`;
+//#endregion
+export { i as t };
+
+//# sourceMappingURL=InfoBanner-DkQEPd77-DLn4jLB0.js.map

@@ -1,0 +1,25 @@
+import { c as __toESM, t as require_react } from "./react-FyEs_KFe.js";
+//#region node_modules/@heroicons/react/24/outline/esm/ExclamationTriangleIcon.js
+var import_react = /* @__PURE__ */ __toESM(require_react());
+function ExclamationTriangleIcon({ title, titleId, ...props }, svgRef) {
+	return /*#__PURE__*/ import_react.createElement("svg", Object.assign({
+		xmlns: "http://www.w3.org/2000/svg",
+		fill: "none",
+		viewBox: "0 0 24 24",
+		strokeWidth: 1.5,
+		stroke: "currentColor",
+		"aria-hidden": "true",
+		"data-slot": "icon",
+		ref: svgRef,
+		"aria-labelledby": titleId
+	}, props), title ? /*#__PURE__*/ import_react.createElement("title", { id: titleId }, title) : null, /*#__PURE__*/ import_react.createElement("path", {
+		strokeLinecap: "round",
+		strokeLinejoin: "round",
+		d: "M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"
+	}));
+}
+var ForwardRef = /*#__PURE__*/ import_react.forwardRef(ExclamationTriangleIcon);
+//#endregion
+export { ForwardRef as t };
+
+//# sourceMappingURL=ExclamationTriangleIcon-b7VoIo-L.js.map

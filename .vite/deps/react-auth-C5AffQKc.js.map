@@ -1,0 +1,1 @@
+{"version":3,"file":"react-auth-C5AffQKc.js","names":[],"sources":["../../optional-peer-dep:__vite-optional-peer-dep:@stripe/crypto:@privy-io/react-auth"],"sourcesContent":["module.exports = {};throw new Error(`Could not resolve \"@stripe/crypto\" imported by \"@privy-io/react-auth\". Is it installed?`)"],"mappings":";;;CAAA,OAAO,UAAU,CAAC;CAAE,MAAM,IAAI,MAAM,yFAAyF"}
